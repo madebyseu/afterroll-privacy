@@ -6,6 +6,8 @@
   <title>AfterRoll Gizlilik Politikası | SEU Studios</title>
   <meta name="description" content="SEU Studios tarafından geliştirilen AfterRoll Android uygulamasının gizlilik politikası: işlenen veriler, sunucuların yeri, paylaşım, saklama ve veri silme.">
   <meta name="theme-color" content="#14110F">
+  <link rel="alternate" hreflang="tr" href="https://madebyseu.github.io/afterroll-privacy/">
+  <link rel="alternate" hreflang="en" href="https://madebyseu.github.io/afterroll-privacy/en/">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='11' fill='%2314110F'/%3E%3Ccircle cx='20' cy='20' r='9.5' fill='none' stroke='%23F1E6D2' stroke-width='4'/%3E%3Ccircle cx='29' cy='11' r='7' fill='%23FF6A1A' fill-opacity='.9'/%3E%3C/svg%3E">
   <style>
     :root {
@@ -38,6 +40,7 @@
     .brand-text { display: flex; flex-direction: column; line-height: 1.2; }
     .brand-name { font-weight: 700; font-size: 1.125rem; color: var(--accent); }
     .brand-publisher { font-size: 0.8125rem; color: var(--muted); letter-spacing: 0.04em; text-transform: uppercase; }
+    .header-links { display: flex; align-items: center; gap: 1.25rem; font-size: 0.9375rem; font-weight: 600; white-space: nowrap; }
     .header-contact { font-size: 0.9375rem; font-weight: 600; white-space: nowrap; }
     .hero { padding: 3rem 0 2rem; }
     .eyebrow { display: inline-block; margin: 0 0 0.75rem; padding: 0.25rem 0.75rem; background: var(--tint); color: var(--accent-dark); border-radius: 999px; font-size: 0.8125rem; font-weight: 600; }
@@ -102,7 +105,7 @@
           <span class="brand-publisher" lang="en">SEU Studios</span>
         </span>
       </a>
-      <a class="header-contact" href="mailto:madebyseu@gmail.com">İletişim</a>
+      <nav class="header-links" aria-label="Dil ve iletişim"><a href="en/" lang="en" hreflang="en">English</a><a class="header-contact" href="mailto:madebyseu@gmail.com">İletişim</a></nav>
     </div>
   </header>
 
@@ -133,7 +136,7 @@
         <li><a href="#guncellemeler">Politika Güncellemeleri</a></li>
         <li><a href="#iletisim">İletişim</a></li>
       </ol>
-      <p><a href="#en" lang="en">English summary</a></p>
+      <p><a href="en/" lang="en" hreflang="en">English version</a></p>
     </nav>
 
     <article class="policy">
@@ -220,16 +223,7 @@
 
       <section id="kvkk" aria-labelledby="kvkk-baslik">
         <h2 id="kvkk-baslik">9. KVKK Kapsamındaki Haklarınız</h2>
-        <p>6698 sayılı Kişisel Verilerin Korunması Kanunu'nun 11. maddesi uyarınca:</p>
-        <ul>
-          <li>Verilerinizin işlenip işlenmediğini öğrenebilir ve bilgi isteyebilirsiniz.</li>
-          <li>İşlenme amacını ve yurt içinde veya yurt dışında kimlere aktarıldığını öğrenebilirsiniz.</li>
-          <li>Eksik veya yanlış verilerin düzeltilmesini, verilerinizin silinmesini isteyebilirsiniz.</li>
-          <li>Düzeltme ve silme işlemlerinin, verilerin aktarıldığı kişilere bildirilmesini isteyebilirsiniz.</li>
-          <li>Verilerin yalnızca otomatik sistemlerle analiz edilmesiyle aleyhinize çıkan bir sonuca itiraz edebilirsiniz.</li>
-          <li>Kanuna aykırı işleme nedeniyle uğradığınız zararın giderilmesini talep edebilirsiniz.</li>
-        </ul>
-        <p>Bunun için <a href="mailto:madebyseu@gmail.com">madebyseu@gmail.com</a> adresine yazmanız yeterlidir. Yanıtı yetersiz bulursanız Kişisel Verileri Koruma Kurulu'na şikâyette bulunabilirsiniz.</p>
+        <p>6698 sayılı Kişisel Verilerin Korunması Kanunu'nun 11. maddesinde sayılan haklarınızı kullanmak için <a href="mailto:madebyseu@gmail.com">madebyseu@gmail.com</a> adresine yazabilirsiniz.</p>
       </section>
 
       <section id="barindirma" aria-labelledby="barindirma-baslik">
@@ -249,20 +243,6 @@
           <span>SEU Studios</span>
           <a href="mailto:madebyseu@gmail.com">madebyseu@gmail.com</a>
         </div>
-      </section>
-
-      <section id="en" lang="en" aria-labelledby="en-title">
-        <h2 id="en-title">English Summary</h2>
-        <p>AfterRoll is a disposable camera app for events, made by <strong>SEU Studios</strong>, the studio name of an independent developer (not a registered company).</p>
-        <ul>
-          <li><strong>What we process:</strong> a random anonymous ID, the name you type, roll details (name, invite code, times, shot counts), the photos you take, and technical IDs from Google Play Integrity and Firebase. Location and device details (EXIF) are removed from photos before upload.</li>
-          <li><strong>What we don't:</strong> location, contacts, microphone, ads or analytics. We do not sell your data.</li>
-          <li><strong>Where:</strong> Google Firebase and Google Cloud servers in the <strong>United States (us-central1, Iowa)</strong>, encrypted in transit.</li>
-          <li><strong>Who sees photos:</strong> nobody in the app before the roll opens; after that, the roll's members.</li>
-          <li><strong>Children:</strong> AfterRoll is not for children under 13.</li>
-        </ul>
-        <h3 id="delete">Delete your AfterRoll data</h3>
-        <p>E-mail <a href="mailto:madebyseu@gmail.com?subject=AfterRoll%20data%20deletion">madebyseu@gmail.com</a> with the subject "AfterRoll data deletion", the roll's invite code and the name you used. We finish within 30 days, free of charge: your name, membership records and photos are deleted. If you host the roll, the roll and all its photos are deleted too. Closed rolls are not deleted automatically yet.</p>
       </section>
     </article>
   </main>
