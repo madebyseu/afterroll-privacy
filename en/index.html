@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AfterRoll Privacy Policy | SEU Studios</title>
+  <meta name="description" content="Privacy policy of AfterRoll, the Android app by SEU Studios: what data is processed, where the servers are, sharing, retention and data deletion.">
+  <meta name="theme-color" content="#14110F">
+  <link rel="alternate" hreflang="tr" href="https://madebyseu.github.io/afterroll-privacy/">
+  <link rel="alternate" hreflang="en" href="https://madebyseu.github.io/afterroll-privacy/en/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='11' fill='%2314110F'/%3E%3Ccircle cx='20' cy='20' r='9.5' fill='none' stroke='%23F1E6D2' stroke-width='4'/%3E%3Ccircle cx='29' cy='11' r='7' fill='%23FF6A1A' fill-opacity='.9'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      --accent: #9a3f08;
+      --accent-dark: #74300a;
+      --tint: #fbeadc;
+      --tint-strong: #f1d3ba;
+      --bg: #faf7f2;
+      --surface: #ffffff;
+      --text: #201d1a;
+      --muted: #5e554a;
+      --border: #e4ded4;
+      --radius: 16px;
+      --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--font); font-size: 1.0625rem; line-height: 1.7; overflow-wrap: break-word; }
+    a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    a:hover { color: var(--accent-dark); }
+    :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+    .skip-link { position: absolute; left: 1rem; top: -4rem; z-index: 10; padding: 0.6rem 1rem; background: var(--accent); color: #fff; border-radius: 10px; font-weight: 600; }
+    .skip-link:focus { top: 1rem; color: #fff; }
+    .container { width: 100%; max-width: 760px; margin: 0 auto; padding: 0 1.25rem; }
+    .site-header { background: var(--surface); border-bottom: 1px solid var(--border); }
+    .site-header .container { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 72px; }
+    .brand { display: flex; align-items: center; gap: 0.75rem; color: var(--text); text-decoration: none; }
+    .brand-mark { flex: none; width: 40px; height: 40px; }
+    .brand-text { display: flex; flex-direction: column; line-height: 1.2; }
+    .brand-name { font-weight: 700; font-size: 1.125rem; color: var(--accent); }
+    .brand-publisher { font-size: 0.8125rem; color: var(--muted); letter-spacing: 0.04em; text-transform: uppercase; }
+    .header-links { display: flex; align-items: center; gap: 1.25rem; font-size: 0.9375rem; font-weight: 600; white-space: nowrap; }
+    .header-contact { font-size: 0.9375rem; font-weight: 600; white-space: nowrap; }
+    .hero { padding: 3rem 0 2rem; }
+    .eyebrow { display: inline-block; margin: 0 0 0.75rem; padding: 0.25rem 0.75rem; background: var(--tint); color: var(--accent-dark); border-radius: 999px; font-size: 0.8125rem; font-weight: 600; }
+    h1 { margin: 0 0 0.75rem; font-size: clamp(2rem, 6vw, 2.75rem); line-height: 1.15; letter-spacing: -0.02em; }
+    .lead { margin: 0 0 1.25rem; color: var(--muted); font-size: 1.125rem; }
+    .meta { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; margin: 0; padding: 0; list-style: none; color: var(--muted); font-size: 0.9375rem; }
+    .meta strong { color: var(--text); font-weight: 600; }
+    .toc { margin: 0 0 2rem; padding: 1.25rem 1.5rem; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); }
+    .toc h2 { margin: 0 0 0.75rem; font-size: 1rem; color: var(--accent); }
+    .toc ol { margin: 0; padding-left: 1.4rem; columns: 2; column-gap: 2rem; }
+    .toc li { break-inside: avoid; padding: 0.15rem 0; }
+    .toc a { text-decoration: none; }
+    .toc a:hover { text-decoration: underline; }
+    .toc p { margin: 0.75rem 0 0; }
+    .policy section { margin: 0 0 1.25rem; padding: 1.5rem; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); scroll-margin-top: 1rem; }
+    .policy h2 { margin: 0 0 0.75rem; font-size: 1.375rem; line-height: 1.3; color: var(--accent); }
+    .policy h3 { margin: 1.25rem 0 0.5rem; font-size: 1.0625rem; }
+    .policy p { margin: 0 0 0.85rem; }
+    .policy ul, .policy ol { margin: 0 0 0.85rem; padding-left: 1.25rem; }
+    .policy li { margin: 0.25rem 0; }
+    .policy section > :last-child { margin-bottom: 0; }
+    .note { padding: 0.85rem 1rem; background: var(--tint); border-left: 4px solid var(--accent); border-radius: 10px; }
+    .contact-card { display: flex; flex-direction: column; gap: 0.25rem; padding: 1rem 1.25rem; background: var(--tint); border: 1px solid var(--tint-strong); border-radius: 12px; }
+    .contact-card a { font-weight: 600; font-size: 1.0625rem; }
+    .site-footer { margin-top: 2rem; padding: 2rem 0 2.5rem; background: var(--surface); border-top: 1px solid var(--border); color: var(--muted); font-size: 0.9375rem; }
+    .site-footer p { margin: 0.25rem 0; }
+    .site-footer strong { color: var(--text); }
+    @media (max-width: 600px) {
+      body { font-size: 1rem; }
+      .hero { padding: 2rem 0 1.5rem; }
+      .toc ol { columns: 1; }
+      .policy section { padding: 1.25rem 1.1rem; }
+      .header-contact { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="./" aria-label="AfterRoll Privacy Policy home">
+        <svg class="brand-mark" viewBox="18 18 72 72" aria-hidden="true" focusable="false">
+          <defs>
+            <clipPath id="kare"><rect x="18" y="18" width="72" height="72" rx="20"/></clipPath>
+            <radialGradient id="isik" gradientUnits="userSpaceOnUse" cx="78" cy="30" r="34">
+              <stop offset="0" stop-color="#FFB347" stop-opacity=".95"/>
+              <stop offset=".55" stop-color="#FF6A1A" stop-opacity=".85"/>
+              <stop offset="1" stop-color="#FF6A1A" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <g clip-path="url(#kare)">
+            <rect x="18" y="18" width="72" height="72" fill="#14110F"/>
+            <circle cx="54" cy="54" r="15" fill="#0A0807"/>
+            <circle cx="54" cy="54" r="21" fill="none" stroke="#F1E6D2" stroke-width="8"/>
+            <circle cx="49" cy="49" r="3.5" fill="#F1E6D2" fill-opacity=".35"/>
+            <circle cx="78" cy="30" r="34" fill="url(#isik)"/>
+          </g>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">AfterRoll</span>
+          <span class="brand-publisher">SEU Studios</span>
+        </span>
+      </a>
+      <nav class="header-links" aria-label="Language and contact"><a href="../" lang="tr" hreflang="tr">Türkçe</a><a class="header-contact" href="mailto:madebyseu@gmail.com">Contact</a></nav>
+    </div>
+  </header>
+
+  <main id="content" class="container" tabindex="-1">
+    <div class="hero">
+      <p class="eyebrow">Android app</p>
+      <h1>Privacy Policy</h1>
+      <p class="lead">This policy explains what information AfterRoll, an app developed by SEU Studios, processes, where it is stored, and how you can have your data deleted.</p>
+      <ul class="meta">
+        <li><strong>Last updated:</strong> <time datetime="2026-12-09">December 9, 2026</time></li>
+        <li><strong>App package:</strong> com.seustudios.afterroll</li>
+      </ul>
+    </div>
+
+    <nav class="toc" aria-labelledby="toc-title">
+      <h2 id="toc-title">Contents</h2>
+      <ol>
+        <li><a href="#publisher">Publisher and Contact</a></li>
+        <li><a href="#how-it-works">How AfterRoll Works</a></li>
+        <li><a href="#data">Data We Process</a></li>
+        <li><a href="#servers">Servers and International Transfer</a></li>
+        <li><a href="#sharing">Sharing of Data</a></li>
+        <li><a href="#delete">Retention and Data Deletion</a></li>
+        <li><a href="#security">Data Security</a></li>
+        <li><a href="#children">Children's Privacy</a></li>
+        <li><a href="#rights">Your Rights</a></li>
+        <li><a href="#hosting">Hosting of This Page</a></li>
+        <li><a href="#updates">Policy Updates</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ol>
+      <p><a href="../" lang="tr" hreflang="tr">Türkçe sürüm</a></p>
+    </nav>
+
+    <article class="policy">
+      <section id="publisher" aria-labelledby="publisher-title">
+        <h2 id="publisher-title">1. Publisher and Contact</h2>
+        <p>AfterRoll is an Android app published under the developer/publisher name <strong>SEU Studios</strong>. SEU Studios is the studio name used by the independent developer (Madebyseu) who builds and publishes the app; it is not a registered company or a separate legal entity.</p>
+        <p>For questions about this policy or your data, write to <a href="mailto:madebyseu@gmail.com">madebyseu@gmail.com</a>.</p>
+      </section>
+
+      <section id="how-it-works" aria-labelledby="how-it-works-title">
+        <h2 id="how-it-works-title">2. How AfterRoll Works</h2>
+        <p>AfterRoll is a disposable camera app where everyone at an event shoots onto the same "roll". One person creates a roll, others join with an invite code, and everyone takes a limited number of shots.</p>
+        <ul>
+          <li>Shots are uploaded to the server after they are taken; until the roll's opening time, nobody can see them in the app, including the person who created the roll.</li>
+          <li>No user account, email or password is required.</li>
+          <li>This version of the app contains no advertising, usage analytics or automatic crash reporting SDK.</li>
+        </ul>
+      </section>
+
+      <section id="data" aria-labelledby="data-title">
+        <h2 id="data-title">3. Data We Process</h2>
+        <p>The following data is processed only to run the app and to prevent abuse:</p>
+        <ul>
+          <li><strong>Anonymous ID:</strong> a random user ID that Firebase creates for you when you first open the app.</li>
+          <li><strong>Your name:</strong> the name you type when you create or join a roll. It does not have to be your real name; people in the same roll can see it.</li>
+          <li><strong>Roll details:</strong> the roll's name, invite code, opening and closing times, when members joined and how many shots they took.</li>
+          <li><strong>Photos:</strong> the shots you take with the app, their small copies and the time they were taken. The shooting date is also printed on the shot.</li>
+          <li><strong>Technical IDs:</strong> the Google Play Integrity result used to check that the app is a genuine copy, and the ID Firebase assigns to the app installation.</li>
+        </ul>
+        <p>Location and device details (EXIF) in photos are removed before the shot leaves your phone.</p>
+        <h3>Data we do not collect</h3>
+        <p>Location, contacts, microphone recordings and other photos on your phone are not collected. The app only asks for camera permission, when you first open the camera.</p>
+        <h3>Data kept on your phone</h3>
+        <p>Shots waiting to be uploaded and your app preferences are kept on your phone. If Android backup is on, preferences such as the name you typed may be included in your Google account backup; shots are not. When you install through an invite link, Google Play's install referrer is read once to fill in the roll code.</p>
+      </section>
+
+      <section id="servers" aria-labelledby="servers-title">
+        <h2 id="servers-title">4. Servers and International Transfer</h2>
+        <p>Data is processed and stored on Google's Firebase and Google Cloud services, on <strong>servers in the United States (us-central1, Iowa)</strong>. When you use the app, <strong>your data is transferred abroad</strong>.</p>
+        <p>Google provides this service on behalf of SEU Studios. Google's servers may temporarily keep technical logs such as IP address and device type for security purposes. More information: <a href="https://firebase.google.com/support/privacy" rel="noopener noreferrer">Firebase privacy and security</a>.</p>
+      </section>
+
+      <section id="sharing" aria-labelledby="sharing-title">
+        <h2 id="sharing-title">5. Sharing of Data</h2>
+        <p>Your data is not sold and is not shared with anyone for advertising.</p>
+        <ul>
+          <li><strong>Members of the roll:</strong> see your name. Shots are shown only to that roll's members, after the roll's opening time.</li>
+          <li><strong>People who know the invite code:</strong> anyone with the code can join the roll; share it only with people you trust.</li>
+          <li><strong>The developer:</strong> does not look at shots except when required, such as a deletion request, a security issue or a legal obligation.</li>
+        </ul>
+        <p>Getting permission from people you photograph is the responsibility of the person taking the shot.</p>
+      </section>
+
+      <section id="delete" aria-labelledby="delete-title">
+        <h2 id="delete-title">6. Retention and Data Deletion</h2>
+        <p>Free rolls close 7 days after opening. <strong>Closed rolls are not deleted automatically yet;</strong> data may be kept until you ask for it to be deleted. Uninstalling the app deletes the data on your phone, not the data on the server.</p>
+        <h3>How to delete your AfterRoll data</h3>
+        <ol>
+          <li>Write to <a href="mailto:madebyseu@gmail.com?subject=AfterRoll%20data%20deletion">madebyseu@gmail.com</a> with the subject <strong>"AfterRoll data deletion"</strong>.</li>
+          <li>Include the roll's invite code and the name you used in the roll. The app does not ask for an account or email, so these are needed to find your records.</li>
+          <li>Your request is completed free of charge within <strong>30 days</strong> at the latest, and you will receive a reply.</li>
+        </ol>
+        <ul>
+          <li><strong>What is deleted:</strong> your name, the membership records linked to your anonymous ID, and the shots you took (with their small copies).</li>
+          <li><strong>If you created the roll:</strong> the roll and all shots in it are deleted.</li>
+          <li><strong>What may be kept:</strong> correspondence about your request, and Google's short-term security logs and backups.</li>
+        </ul>
+      </section>
+
+      <section id="security" aria-labelledby="security-title">
+        <h2 id="security-title">7. Data Security</h2>
+        <ul>
+          <li>Traffic between your phone and the server is encrypted with HTTPS; Google also stores data on the server encrypted.</li>
+          <li>Server rules prevent shots from being read through the app before the opening time.</li>
+          <li>Shots are uploaded only to addresses created for that shot and valid for 15 minutes.</li>
+        </ul>
+        <p>No software or storage method can guarantee absolute security.</p>
+      </section>
+
+      <section id="children" aria-labelledby="children-title">
+        <h2 id="children-title">8. Children's Privacy</h2>
+        <p>AfterRoll is not designed for children under 13 and does not knowingly collect personal data from them. If you believe a child under 13 is using the app, write to <a href="mailto:madebyseu@gmail.com">madebyseu@gmail.com</a>; their data will be deleted.</p>
+      </section>
+
+      <section id="rights" aria-labelledby="rights-title">
+        <h2 id="rights-title">9. Your Rights</h2>
+        <p>To use the rights listed in Article 11 of Türkiye's Personal Data Protection Law No. 6698 (KVKK), or similar rights under the law that applies to you, write to <a href="mailto:madebyseu@gmail.com">madebyseu@gmail.com</a>.</p>
+      </section>
+
+      <section id="hosting" aria-labelledby="hosting-title">
+        <h2 id="hosting-title">10. Hosting of This Page</h2>
+        <p>This page is hosted on GitHub Pages. GitHub may process technical data about access to the page (for example, IP address) under its own privacy policy. This page uses no cookies, analytics, advertising or JavaScript.</p>
+      </section>
+
+      <section id="updates" aria-labelledby="updates-title">
+        <h2 id="updates-title">11. Policy Updates</h2>
+        <p>This policy is updated when the app's features or the way it processes data change (for example, when notifications are added). The current version is always published on this page, and the "Last updated" date at the top is changed.</p>
+      </section>
+
+      <section id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">12. Contact</h2>
+        <p>For questions and requests about privacy, data processing or this policy:</p>
+        <div class="contact-card">
+          <span>SEU Studios</span>
+          <a href="mailto:madebyseu@gmail.com">madebyseu@gmail.com</a>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>AfterRoll</strong> · SEU Studios</p>
+      <p>Contact: <a href="mailto:madebyseu@gmail.com">madebyseu@gmail.com</a></p>
+      <p>Last updated: <time datetime="2026-12-09">December 9, 2026</time></p>
+    </div>
+  </footer>
+</body>
+</html>
