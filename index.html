@@ -118,6 +118,16 @@
       .policy p, .policy li { color: #111; }
       .filmstrip, .lang-switch, .skip-link { display: none; }
     }
+
+    /* Gezinme çubuğu (breadcrumb) */
+    .crumbs { display: flex; flex-wrap: wrap; align-items: center; gap: 0.15rem 0.5rem; margin: 0 0 1rem; font-size: 0.875rem; color: var(--muted); }
+    .crumbs a { color: var(--text); font-weight: 500; padding-block: 0.7rem; margin-block: -0.7rem; }
+    .crumbs a:hover { color: var(--text); }
+    .crumbs span[aria-hidden] { color: var(--muted); }
+    .crumbs [aria-current] { color: var(--text); font-weight: 600; }
+    
+    /* Alt bilgi bağlantıları: en az 44px dokunma alanı, satır yüksekliği değişmez */
+    .site-footer a { display: inline-block; padding-block: 0.7rem; margin-block: -0.7rem; }
   </style>
 </head>
 <body>
@@ -154,6 +164,11 @@
 
   <main id="icerik" class="container" tabindex="-1">
     <div class="hero">
+      <nav class="crumbs" aria-label="Sayfa yolu">
+        <a href="/">SEU Studios</a><span aria-hidden="true">/</span>
+        <a href="/afterroll/">AfterRoll</a><span aria-hidden="true">/</span>
+        <span aria-current="page">Gizlilik Politikası</span>
+      </nav>
       <p class="eyebrow">Android uygulaması</p>
       <h1>Gizlilik Politikası</h1>
       <p class="lead">Bu politika, SEU Studios tarafından geliştirilen AfterRoll uygulamasının hangi bilgileri işlediğini, bu bilgileri nerede sakladığını ve verilerinizi nasıl sildirebileceğinizi açıklar.</p>
