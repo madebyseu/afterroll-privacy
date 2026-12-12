@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AfterRoll Kullanım Şartları | SEU Studios</title>
+  <meta name="description" content="AfterRoll Android uygulamasının kullanım şartları: yasak içerik, raporlama ve engelleme, ev sahibinin hakları ve ücretli paketler.">
+  <meta name="theme-color" content="#14110F">
+  <meta name="color-scheme" content="dark light">
+  <link rel="alternate" hreflang="tr" href="https://madebyseu.github.io/afterroll-privacy/kosullar/">
+  <link rel="alternate" hreflang="en" href="https://madebyseu.github.io/afterroll-privacy/en/terms/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='11' fill='%2314110F'/%3E%3Ccircle cx='20' cy='20' r='9.5' fill='none' stroke='%23F1E6D2' stroke-width='4'/%3E%3Ccircle cx='29' cy='11' r='7' fill='%23FF6A1A' fill-opacity='.9'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      --bg: #14110F;
+      --surface: #1D1814;
+      --raised: #262019;
+      --film: #0A0807;
+      --text: #F1E6D2;
+      --muted: #BDB09B;
+      --line: #3A3129;
+      --light: #FF6A1A;
+      --amber: #FFB347;
+      --link: #FF9A57;
+      --radius: 14px;
+      --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --edge: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+      color-scheme: dark;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--font); font-size: 1.0625rem; line-height: 1.7; overflow-wrap: break-word; }
+    a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    a:hover { color: var(--amber); }
+    :focus-visible { outline: 3px solid var(--amber); outline-offset: 3px; border-radius: 6px; }
+    .skip-link { position: absolute; left: 1rem; top: -4rem; z-index: 10; padding: 0.6rem 1rem; background: var(--light); color: var(--film); border-radius: 10px; font-weight: 700; }
+    .skip-link:focus { top: 1rem; color: var(--film); }
+    .container { width: 100%; max-width: 760px; margin: 0 auto; padding: 0 1.25rem; }
+    .site-header { border-bottom: 1px solid var(--line); }
+    .site-header .container { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 72px; }
+    .brand { display: flex; align-items: center; gap: 0.75rem; color: var(--text); text-decoration: none; }
+    .brand:hover { color: var(--text); }
+    .brand-mark { flex: none; width: 40px; height: 40px; }
+    .brand-text { display: flex; flex-direction: column; line-height: 1.2; }
+    .brand-name { font-weight: 800; font-size: 1.125rem; letter-spacing: -0.01em; }
+    .brand-publisher { font-size: 0.8125rem; color: var(--muted); }
+    .header-actions { display: flex; align-items: center; gap: 1rem; }
+    .header-contact { font-size: 0.9375rem; font-weight: 600; white-space: nowrap; }
+    .lang-switch { display: flex; padding: 3px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); }
+    .lang-switch a { min-width: 2.5rem; padding: 0.2rem 0.65rem; border-radius: 999px; color: var(--muted); font-size: 0.8125rem; font-weight: 700; text-align: center; text-decoration: none; }
+    .lang-switch a:hover { color: var(--text); }
+    .lang-switch a[aria-current="page"] { background: var(--light); color: var(--film); }
+    .hero { padding: 3rem 0 1.75rem; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 0.5rem; margin: 0 0 1rem; padding: 0.25rem 0.8rem; background: var(--raised); color: var(--text); border-radius: 999px; font-size: 0.8125rem; font-weight: 600; }
+    .eyebrow::before { content: ""; width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--light); box-shadow: 0 0 8px 2px rgba(255, 106, 26, 0.55); }
+    h1 { margin: 0 0 0.75rem; font-size: clamp(2.25rem, 7vw, 3.25rem); font-weight: 800; line-height: 1.05; letter-spacing: -0.03em; }
+    .lead { margin: 0 0 1.25rem; color: var(--muted); font-size: 1.125rem; }
+    .meta { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; margin: 0; padding: 0; list-style: none; color: var(--muted); font-size: 0.9375rem; }
+    .meta strong { color: var(--text); font-weight: 600; }
+
+    /* Film şeridi: AfterRoll'un imzası */
+    .filmstrip { position: relative; margin: 2rem 0 0; padding: 18px 0 34px; background: var(--film);
+      border-radius: 6px; overflow: hidden; }
+    .filmstrip::before, .filmstrip::after { content: ""; position: absolute; left: 0; right: 0; height: 8px;
+      background: repeating-linear-gradient(90deg, transparent 0 7px, #2B241E 7px 17px, transparent 17px 24px); }
+    .filmstrip::before { top: 5px; }
+    .filmstrip::after { bottom: 5px; }
+    .frames { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; padding: 0 6px; }
+    .frames span { aspect-ratio: 3 / 2; border-radius: 3px; background: #1A1512; }
+    .frames span:last-child { background:
+        radial-gradient(circle at 85% 20%, rgba(255, 179, 71, 0.95) 0, rgba(255, 106, 26, 0.75) 30%, rgba(255, 106, 26, 0) 75%), #1A1512; }
+    .edge { position: absolute; left: 12px; bottom: 17px; margin: 0; color: #8A6A4C; font: 600 0.625rem/1 var(--edge); letter-spacing: 0.08em; }
+
+    .summary { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.75rem; margin: 1.5rem 0 2rem; padding: 0; list-style: none; }
+    .summary li { padding: 1rem 1.1rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); color: var(--muted); font-size: 0.9375rem; line-height: 1.55; }
+    .summary strong { display: block; margin-bottom: 0.2rem; color: var(--text); font-size: 1rem; }
+
+    .toc { margin: 0 0 2rem; padding: 1.25rem 1.5rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+    .toc h2 { margin: 0 0 0.75rem; font-size: 1rem; }
+    .toc ol { margin: 0; padding: 0; list-style: none; columns: 2; column-gap: 2rem; counter-reset: kare; }
+    .toc li { break-inside: avoid; display: flex; gap: 0.75rem; padding: 0.2rem 0; counter-increment: kare; }
+    .toc li::before { content: counter(kare, decimal-leading-zero); flex: none; padding-top: 0.2rem; color: var(--light); font: 600 0.75rem/1.5 var(--edge); }
+    .toc a { color: var(--text); text-decoration: none; }
+    .toc a:hover { color: var(--amber); text-decoration: underline; }
+
+    .policy section { margin: 0 0 1rem; padding: 1.5rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); scroll-margin-top: 1rem; }
+    .policy section:target { border-color: var(--light); }
+    .policy h2 { display: flex; align-items: center; gap: 0.75rem; margin: 0 0 0.85rem; font-size: 1.375rem; font-weight: 800; line-height: 1.25; letter-spacing: -0.01em; }
+    .frame { flex: none; display: inline-grid; place-items: center; min-width: 2.25rem; height: 1.6rem; padding: 0 0.4rem; border: 2px solid var(--light); border-radius: 5px; color: var(--light); font: 700 0.8125rem/1 var(--edge); }
+    .policy h3 { margin: 1.25rem 0 0.5rem; font-size: 1.0625rem; }
+    .policy p { margin: 0 0 0.85rem; }
+    .policy p, .policy li { color: #DCD0BC; }
+    .policy strong { color: var(--text); }
+    .policy ul, .policy ol { margin: 0 0 0.85rem; padding-left: 1.25rem; }
+    .policy li { margin: 0.25rem 0; }
+    .policy li::marker { color: var(--light); }
+    .policy section > :last-child { margin-bottom: 0; }
+    .note { padding: 0.85rem 1rem; background: var(--raised); border-left: 4px solid var(--light); border-radius: 10px; }
+    .contact-card { display: flex; flex-direction: column; gap: 0.25rem; padding: 1rem 1.25rem; background: var(--raised); border: 1px solid var(--line); border-radius: 12px; }
+    .contact-card a { font-weight: 700; font-size: 1.0625rem; }
+    .site-footer { margin-top: 2rem; padding: 2rem 0 2.5rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9375rem; }
+    .site-footer p { margin: 0.25rem 0; }
+    .site-footer strong { color: var(--text); }
+    @media (max-width: 600px) {
+      body { font-size: 1rem; }
+      .hero { padding: 2rem 0 1.25rem; }
+      .frames { grid-template-columns: repeat(4, 1fr); }
+      .frames span:nth-child(n+4):not(:last-child) { display: none; }
+      .summary { grid-template-columns: 1fr; }
+      .toc ol { columns: 1; }
+      .policy section { padding: 1.25rem 1.1rem; }
+      .header-contact { display: none; }
+    }
+    @media print {
+      :root { --bg: #fff; --surface: #fff; --raised: #f4efe7; --text: #111; --muted: #444; --line: #ccc; --link: #8a3a07; --light: #8a3a07; color-scheme: light; }
+      .policy p, .policy li { color: #111; }
+      .filmstrip, .lang-switch, .skip-link { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#icerik">İçeriğe geç</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="../" aria-label="AfterRoll Gizlilik Politikası ana sayfa">
+        <svg class="brand-mark" viewBox="18 18 72 72" aria-hidden="true" focusable="false">
+          <defs>
+            <clipPath id="kare"><rect x="18" y="18" width="72" height="72" rx="20"/></clipPath>
+            <radialGradient id="isik" gradientUnits="userSpaceOnUse" cx="78" cy="30" r="34">
+              <stop offset="0" stop-color="#FFB347" stop-opacity=".95"/>
+              <stop offset=".55" stop-color="#FF6A1A" stop-opacity=".85"/>
+              <stop offset="1" stop-color="#FF6A1A" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <g clip-path="url(#kare)">
+            <rect x="18" y="18" width="72" height="72" fill="#14110F"/>
+            <circle cx="54" cy="54" r="15" fill="#0A0807"/>
+            <circle cx="54" cy="54" r="21" fill="none" stroke="#F1E6D2" stroke-width="8"/>
+            <circle cx="49" cy="49" r="3.5" fill="#F1E6D2" fill-opacity=".35"/>
+            <circle cx="78" cy="30" r="34" fill="url(#isik)"/>
+          </g>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">AfterRoll</span>
+          <span class="brand-publisher" lang="en">SEU Studios</span>
+        </span>
+      </a>
+      <div class="header-actions"><a class="header-contact" href="mailto:madebyseu@gmail.com">İletişim</a><nav class="lang-switch" aria-label="Dil seçimi"><a href="./" hreflang="tr" lang="tr" aria-current="page">TR</a><a href="../en/terms/" hreflang="en" lang="en" aria-label="English">EN</a></nav></div>
+    </div>
+  </header>
+
+  <main id="icerik" class="container" tabindex="-1">
+    <div class="hero">
+      <p class="eyebrow">Android uygulaması</p>
+      <h1>Kullanım Şartları</h1>
+      <p class="lead">Bu şartlar, AfterRoll uygulamasını kullanırken uymanız gereken kuralları anlatır. Uygulamada kare çekmeden önce bu şartları kabul edersiniz. Kişisel verilerinizi nasıl işlediğimiz ayrı bir belgede, <a href="../">Gizlilik Politikası</a>'nda yer alır.</p>
+      <ul class="meta">
+        <li><strong>Sürüm:</strong> 1</li>
+        <li><strong>Yürürlük tarihi:</strong> <time datetime="2026-12-12">12 Aralık 2026</time></li>
+        <li><strong>Uygulama paketi:</strong> com.seustudios.afterroll</li>
+      </ul>
+      <div class="filmstrip" aria-hidden="true"><div class="frames"><span></span><span></span><span></span><span></span><span></span><span></span></div><p class="edge">AFTERROLL 400 ▸ 27</p></div>
+    </div>
+
+    <ul class="summary" aria-label="Kısaca">
+      <li><strong>13 yaş ve üstü</strong>18 yaşından küçükseniz bir velinizin bilgisiyle kullanın.</li>
+      <li><strong>Yasak içerik</strong>Müstehcen, şiddet içeren, taciz eden veya rızasız çekilmiş kareler yasaktır. <a href="#yasak-icerik">Liste</a></li>
+      <li><strong>Raporla ve engelle</strong>Uygunsuz kareyi ve kişiyi uygulamadan raporlayabilir, kişiyi engelleyebilirsiniz.</li>
+      <li><strong>Kareler sizin</strong>Karelerinizin sahibi sizsiniz; satılmaz, reklamda kullanılmaz.</li>
+    </ul>
+    <nav class="toc" aria-labelledby="toc-baslik">
+      <h2 id="toc-baslik">İçindekiler</h2>
+      <ol>
+        <li><a href="#biz-kimiz">Biz kimiz?</a></li>
+        <li><a href="#afterroll-nedir">AfterRoll nedir?</a></li>
+        <li><a href="#kimler-kullanabilir">Kimler kullanabilir?</a></li>
+        <li><a href="#yasak-icerik">Yasak içerik</a></li>
+        <li><a href="#raporlama-ve-engelleme">Raporlama ve engelleme</a></li>
+        <li><a href="#ev-sahibinin-haklari">Ev sahibinin hakları</a></li>
+        <li><a href="#i-hlal-durumunda">İhlal durumunda</a></li>
+        <li><a href="#i-ceriginizin-sahibi-sizsiniz">İçeriğinizin sahibi sizsiniz</a></li>
+        <li><a href="#ucretli-paketler">Ücretli paketler</a></li>
+        <li><a href="#hizmet-oldugu-gibi-sunulur">Hizmet olduğu gibi sunulur</a></li>
+        <li><a href="#saklama-suresi">Saklama süresi</a></li>
+        <li><a href="#degisiklikler">Değişiklikler</a></li>
+        <li><a href="#i-letisim">İletişim</a></li>
+      </ol>
+    </nav>
+
+    <article class="policy">
+      <section id="biz-kimiz" aria-labelledby="biz-kimiz-baslik">
+        <h2 id="biz-kimiz-baslik"><span class="frame" aria-hidden="true">1</span>Biz kimiz?</h2>
+        <p>AfterRoll, SEU Studios adıyla yayımlanan bir Android uygulamasıdır. SEU Studios, uygulamayı geliştiren bağımsız geliştiricinin (Madebyseu) kullandığı stüdyo adıdır. Tescilli bir şirket ya da ayrı bir tüzel kişilik değildir. İletişim: <a href="mailto:madebyseu@gmail.com">madebyseu@gmail.com</a></p>
+      </section>
+
+      <section id="afterroll-nedir" aria-labelledby="afterroll-nedir-baslik">
+        <h2 id="afterroll-nedir-baslik"><span class="frame" aria-hidden="true">2</span>AfterRoll nedir?</h2>
+        <p>AfterRoll bir kullan-at kamera uygulamasıdır. Bir kişi rulo (oda) kurar, diğerleri davet koduyla katılır. Herkes sınırlı sayıda kare çeker. Kareler, rulonun açılış saatine kadar ev sahibi dahil kimseye gösterilmez. Açılış saatinden sonra yalnız o rulonun üyeleri görür.</p>
+      </section>
+
+      <section id="kimler-kullanabilir" aria-labelledby="kimler-kullanabilir-baslik">
+        <h2 id="kimler-kullanabilir-baslik"><span class="frame" aria-hidden="true">3</span>Kimler kullanabilir?</h2>
+        <p>AfterRoll'u kullanmak için en az 13 yaşında olmalısınız. 18 yaşından küçükseniz uygulamayı bir ebeveyninizin ya da velinizin bilgisiyle kullanın.</p>
+      </section>
+
+      <section id="yasak-icerik" aria-labelledby="yasak-icerik-baslik">
+        <h2 id="yasak-icerik-baslik"><span class="frame" aria-hidden="true">4</span>Yasak içerik</h2>
+        <p>Aşağıdaki içerikleri çekmek, yüklemek ya da paylaşmak yasaktır:</p>
+        <ul>
+          <li>Müstehcen içerik, çıplaklık ve cinsel içerik.</li>
+          <li>Çocukları cinsel açıdan istismar eden ya da çocukları cinselleştiren her türlü içerik. Bu tür içerik kaldırılır, kişinin erişimi engellenir ve yetkili makamlara bildirilir.</li>
+          <li>Şiddet, kendine zarar verme ya da başkasına zarar vermeye çağıran içerik.</li>
+          <li>Irk, etnik köken, din, cinsiyet, cinsel yönelim, engellilik ya da benzeri bir özellik nedeniyle nefret ya da ayrımcılık içeren içerik.</li>
+          <li>Taciz, zorbalık, tehdit ya da birini küçük düşürmek için çekilmiş içerik.</li>
+          <li>Başkasının rızası olmadan çekilmiş ya da paylaşılmış özel görüntüler: tuvalet, soyunma odası gibi özel alanlardaki görüntüler veya kişinin açıkça istemediği kareler.</li>
+          <li>Yasa dışı bir eylemi gösteren, öven ya da kolaylaştıran içerik.</li>
+          <li>Başkasının telif hakkını ya da diğer haklarını ihlal eden içerik.</li>
+        </ul>
+        <p>Başkalarının fotoğrafını çekerken izinlerini almak sizin sorumluluğunuzdadır.</p>
+      </section>
+
+      <section id="raporlama-ve-engelleme" aria-labelledby="raporlama-ve-engelleme-baslik">
+        <h2 id="raporlama-ve-engelleme-baslik"><span class="frame" aria-hidden="true">5</span>Raporlama ve engelleme</h2>
+        <ul>
+          <li><strong>Kareyi raporlama:</strong> Uygun olmadığını düşündüğünüz kareyi uygulamadaki "Raporla" düğmesiyle bildirebilirsiniz. Raporladığınız kare sizin için hemen gizlenir.</li>
+          <li><strong>Kişiyi raporlama:</strong> Bir rulo üyesini, rulonun üye listesinden raporlayabilirsiniz.</li>
+          <li><strong>Engelleme:</strong> Bir kişiyi engellediğinizde onun kareleri ve adı size hiçbir yerde gösterilmez.</li>
+          <li><strong>Otomatik gizleme:</strong> İki farklı kişinin raporladığı kare, rulodaki herkesten gizlenir.</li>
+          <li><strong>İnceleme:</strong> Her rapor geliştiriciye iletilir ve incelenir. İhlal görülen içerik kaldırılır.</li>
+        </ul>
+        <p>Raporlama aracını kötüye kullanmak, örneğin uygun içeriği art arda haksız yere raporlamak, de bu şartların ihlalidir.</p>
+      </section>
+
+      <section id="ev-sahibinin-haklari" aria-labelledby="ev-sahibinin-haklari-baslik">
+        <h2 id="ev-sahibinin-haklari-baslik"><span class="frame" aria-hidden="true">6</span>Ev sahibinin hakları</h2>
+        <p>Ruloyu kuran kişi (ev sahibi):</p>
+        <ul>
+          <li>Rulodaki bir kareyi herkesten kaldırabilir.</li>
+          <li>Otomatik gizlenen bir kareyi geri açabilir. Geri açılan kare hakkındaki yeni raporlar yalnız geliştirici tarafından değerlendirilir.</li>
+          <li>Bir üyeyi rulodan çıkarabilir. Çıkarılan üye yeni kare çekemez, galeriyi göremez ve kareleri rulodaki herkesten gizlenir.</li>
+        </ul>
+      </section>
+
+      <section id="i-hlal-durumunda" aria-labelledby="i-hlal-durumunda-baslik">
+        <h2 id="i-hlal-durumunda-baslik"><span class="frame" aria-hidden="true">7</span>İhlal durumunda</h2>
+        <p>Bu şartları ihlal eden içerik önceden haber verilmeden kaldırılabilir. Ağır ya da tekrarlanan ihlallerde kişinin ruloya ya da uygulamaya erişimi engellenebilir. Yasanın gerektirdiği durumlarda bilgiler yetkili makamlarla paylaşılır.</p>
+      </section>
+
+      <section id="i-ceriginizin-sahibi-sizsiniz" aria-labelledby="i-ceriginizin-sahibi-sizsiniz-baslik">
+        <h2 id="i-ceriginizin-sahibi-sizsiniz-baslik"><span class="frame" aria-hidden="true">8</span>İçeriğinizin sahibi sizsiniz</h2>
+        <p>Çektiğiniz karelerin sahibi sizsiniz ve içerikten siz sorumlusunuz. Kareleri yüklediğinizde AfterRoll'a yalnız hizmeti sunmak için gereken sınırlı bir izin verirsiniz: kareleri saklamak, işlemek (küçültme, film görünümü, tarih damgası) ve rulonun üyelerine göstermek. Bu izin, kareler silindiğinde sona erer. Kareleriniz satılmaz, reklamda kullanılmaz.</p>
+      </section>
+
+      <section id="ucretli-paketler" aria-labelledby="ucretli-paketler-baslik">
+        <h2 id="ucretli-paketler-baslik"><span class="frame" aria-hidden="true">9</span>Ücretli paketler</h2>
+        <p>Bazı rulo paketleri (örneğin Parti ve Düğün) ücretlidir ve Google Play üzerinden satın alınır. Ödeme, fatura ve iade işlemleri Google Play'in kurallarına göre yapılır. Bir paket, satın alındığı ruloda kullanılır.</p>
+      </section>
+
+      <section id="hizmet-oldugu-gibi-sunulur" aria-labelledby="hizmet-oldugu-gibi-sunulur-baslik">
+        <h2 id="hizmet-oldugu-gibi-sunulur-baslik"><span class="frame" aria-hidden="true">10</span>Hizmet olduğu gibi sunulur</h2>
+        <p>AfterRoll "olduğu gibi" sunulur. Hizmetin her zaman kesintisiz ya da hatasız çalışacağını, karelerin hiçbir koşulda kaybolmayacağını garanti edemeyiz. Önemli anlarınızın yedeğini almanızı öneririz. Yasanın izin verdiği ölçüde, uygulamanın kullanımından doğan dolaylı zararlardan sorumlu değiliz.</p>
+      </section>
+
+      <section id="saklama-suresi" aria-labelledby="saklama-suresi-baslik">
+        <h2 id="saklama-suresi-baslik"><span class="frame" aria-hidden="true">11</span>Saklama süresi</h2>
+        <p>Ruloların kareleri pakete göre belirli bir süre saklanır: ücretsiz rulolar açılıştan sonra 7 gün, Parti 30 gün, Düğün 1 yıl. Süre dolduktan sonra rulo kapanır. Verilerinizin silinmesi hakkında ayrıntılar Gizlilik Politikası'ndadır.</p>
+      </section>
+
+      <section id="degisiklikler" aria-labelledby="degisiklikler-baslik">
+        <h2 id="degisiklikler-baslik"><span class="frame" aria-hidden="true">12</span>Değişiklikler</h2>
+        <p>Bu şartlar uygulama değiştikçe güncellenebilir. Önemli bir değişiklikte, bir sonraki kare çekişinizden önce yeni şartları kabul etmeniz istenir. Güncel sürüm her zaman bu sayfadadır.</p>
+      </section>
+
+      <section id="i-letisim" aria-labelledby="i-letisim-baslik">
+        <h2 id="i-letisim-baslik"><span class="frame" aria-hidden="true">13</span>İletişim</h2>
+        <p>Sorularınız, itirazlarınız ve bildirimleriniz için: <a href="mailto:madebyseu@gmail.com">madebyseu@gmail.com</a></p>
+      </section>
+
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>AfterRoll</strong> · SEU Studios</p>
+      <p><a href="../">Gizlilik Politikası</a> · <a href="./" aria-current="page">Kullanım Şartları</a></p>
+      <p>İletişim: <a href="mailto:madebyseu@gmail.com">madebyseu@gmail.com</a></p>
+    </div>
+  </footer>
+</body>
+</html>
