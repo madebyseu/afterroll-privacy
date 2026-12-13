@@ -180,11 +180,11 @@
     </div>
 
     <ul class="summary" aria-label="At a glance">
-      <li><strong>No account</strong>No sign-up, email or password; the app gives you a random ID.</li>
+      <li><strong>No account required</strong>No sign-up or password; the app gives you a random ID. Backing up with Google is optional and only needed to buy a paid pack.</li>
       <li><strong>Sealed until opening</strong>Shots stay hidden from everyone, including the roll's creator, until the opening time.</li>
       <li><strong>No location in photos</strong>Location and device details (EXIF) are removed before a shot leaves your phone.</li>
-      <li><strong>No ads or analytics</strong>This version has no advertising, usage analytics or crash reporting SDK.</li>
-      <li><strong>Camera permission only</strong>No location, contacts, microphone or gallery permission is requested.</li>
+      <li><strong>No ads, anonymous statistics</strong>No ads. We measure how the app is used with anonymous counts; you can turn this off in Settings.</li>
+      <li><strong>Camera and notification permission</strong>No location, contacts, microphone or gallery permission is requested. Notification permission is optional.</li>
       <li><strong>One email to delete</strong>Your data is deleted free of charge within 30 days. <a href="#delete">How?</a></li>
     </ul>
     <nav class="toc" aria-labelledby="toc-title">
@@ -217,8 +217,9 @@
         <p>AfterRoll is a disposable camera app where everyone at an event shoots onto the same "roll". One person creates a roll, others join with an invite code, and everyone takes a limited number of shots.</p>
         <ul>
           <li>Shots are uploaded to the server after they are taken; until the roll's opening time, nobody can see them in the app, including the person who created the roll.</li>
-          <li>No user account, email or password is required.</li>
-          <li>This version of the app contains no advertising, usage analytics or automatic crash reporting SDK.</li>
+          <li>Free use needs no account, email or password. To buy a paid pack (Party or Wedding) you first back up your rolls with your Google account.</li>
+          <li>Paid packs are bought through Google Play Billing. Your payment details are handled by Google; SEU Studios never sees your card or bank details.</li>
+          <li>The app contains no advertising or automatic crash reporting SDK. Google Analytics for Firebase is used for usage statistics (see <a href="#statistics">Usage statistics</a>).</li>
         </ul>
       </section>
 
@@ -232,12 +233,17 @@
           <li><strong>Photos:</strong> the shots you take with the app, their small copies and the time they were taken. The shooting date is also printed on the shot.</li>
           <li><strong>Reports and blocks:</strong> when you report a shot or a person, the reason, the time and what you reported are recorded. The reported person does not see who sent the report. The list of people you block is stored with your anonymous ID and used only to filter what you are shown.</li>
           <li><strong>Technical IDs:</strong> the Google Play Integrity result used to check that the app is a genuine copy, and the ID Firebase assigns to the app installation.</li>
+          <li><strong>Google backup (optional):</strong> if you back up your rolls with Google, your Firebase sign-in record keeps your Google account's email address, name and profile picture link. These are not shown in your rolls and are not shared with roll members; they are used only to restore your rolls on a new phone and to tie paid packs to your account.</li>
+          <li><strong>Purchase records:</strong> when you buy a paid pack, we keep Google Play's purchase token (stored on the server as a one-way hash), the order number, the product, the purchase time, which roll it was applied to and, if any, its refund status. These records are used to verify the payment, stop the same payment being used twice and handle refunds.</li>
+          <li><strong>Notification address:</strong> if you allowed notifications, the address Firebase Cloud Messaging assigns to this installation, so we can tell you when a roll opens. Only the server reads it; it is deleted once it stops working (for example after the app is uninstalled).</li>
         </ul>
         <p>Location and device details (EXIF) in photos are removed before the shot leaves your phone.</p>
         <h3>Data we do not collect</h3>
-        <p>Location, contacts, microphone recordings and other photos on your phone are not collected. The app only asks for camera permission, when you first open the camera.</p>
+        <p>Location, contacts, microphone recordings and other photos on your phone are not collected. The app asks for camera permission when you first open the camera, and for notification permission when you create or join a roll; granting notification permission is optional.</p>
+        <h3 id="statistics">Usage statistics</h3>
+        <p>To improve the app, anonymous usage counts are collected with Google Analytics for Firebase: events such as creating a roll, joining a roll, taking a shot, a roll opening and opening the gallery, plus session and device-type information that Firebase collects automatically. No names, roll names, invite codes, photos or advertising ID are sent; use for advertising and personalization is turned off. This measurement is on by default; you are told on first launch and can turn it off at any time in <strong>Settings &gt; Statistics sharing</strong>. When it is off, this phone sends no statistics.</p>
         <h3>Data kept on your phone</h3>
-        <p>Shots waiting to be uploaded and your app preferences are kept on your phone. If Android backup is on, preferences such as the name you typed may be included in your Google account backup; shots are not. When you install through an invite link, Google Play's install referrer is read once to fill in the roll code.</p>
+        <p>Shots you save from an opened roll go to your phone's <strong>Pictures/AfterRoll</strong> folder (on Android 7-9, wherever you choose in the share menu). These copies are yours and are not deleted when your AfterRoll data is deleted. Shots waiting to be uploaded and your app preferences are kept on your phone. If Android backup is on, preferences such as the name you typed may be included in your Google account backup; shots are not. When you install through an invite link, Google Play's install referrer is read once to fill in the roll code.</p>
       </section>
 
       <section id="servers" aria-labelledby="servers-title">
@@ -252,6 +258,7 @@
         <ul>
           <li><strong>Members of the roll:</strong> see your name. Shots are shown only to that roll's members, after the roll's opening time.</li>
           <li><strong>People who know the invite code:</strong> anyone with the code can join the roll; share it only with people you trust.</li>
+          <li><strong>Google:</strong> paid packs are paid for through Google Play and are covered by Google's own privacy policy. Order details are checked with Google Play to confirm the purchase is valid.</li>
           <li><strong>The developer:</strong> does not look at shots except when required, such as a deletion request, a security issue or a legal obligation. A shot reported from within the app is viewed only to review the report.</li>
         </ul>
         <p>Getting permission from people you photograph is the responsibility of the person taking the shot.</p>
@@ -259,17 +266,18 @@
 
       <section id="delete" aria-labelledby="delete-title">
         <h2 id="delete-title"><span class="frame" aria-hidden="true">6</span>Retention and Data Deletion</h2>
-        <p>Free rolls close 7 days after opening. <strong>Closed rolls are not deleted automatically yet;</strong> data may be kept until you ask for it to be deleted. Uninstalling the app deletes the data on your phone, not the data on the server.</p>
+        <p>Free rolls close 7 days after opening, Party rolls after 30 days and Wedding rolls after 1 year. <strong>Closed rolls are not deleted automatically yet;</strong> data may be kept until you ask for it to be deleted. Uninstalling the app deletes the data on your phone, not the data on the server.</p>
         <h3>How to delete your AfterRoll data</h3>
         <ol>
-          <li>Write to <a href="mailto:madebyseu@gmail.com?subject=AfterRoll%20data%20deletion">madebyseu@gmail.com</a> with the subject <strong>"AfterRoll data deletion"</strong>.</li>
+          <li>In the app, tap <strong>Settings &gt; Delete my data</strong>: an email opens ready, with your anonymous ID. Or write to <a href="mailto:madebyseu@gmail.com?subject=AfterRoll%20data%20deletion">madebyseu@gmail.com</a> with the subject <strong>"AfterRoll data deletion"</strong>.</li>
           <li>Include the roll's invite code and the name you used in the roll. The app does not ask for an account or email, so these are needed to find your records.</li>
           <li>Your request is completed free of charge within <strong>30 days</strong> at the latest, and you will receive a reply.</li>
         </ol>
         <ul>
           <li><strong>What is deleted:</strong> your name, the membership records linked to your anonymous ID, and the shots you took (with their small copies).</li>
           <li><strong>If you created the roll:</strong> the roll and all shots in it are deleted.</li>
-          <li><strong>What may be kept:</strong> correspondence about your request, and Google's short-term security logs and backups.</li>
+          <li><strong>Google backup:</strong> if you backed up with Google, that link and your email address are deleted too.</li>
+          <li><strong>What may be kept:</strong> purchase records, for as long as accounting and refund obligations require; correspondence about your request, and Google's short-term security logs and backups.</li>
         </ul>
       </section>
 

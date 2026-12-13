@@ -180,11 +180,11 @@
     </div>
 
     <ul class="summary" aria-label="Kısaca">
-      <li><strong>Hesap yok</strong>Kayıt, e-posta veya şifre istenmez; uygulama size rastgele bir kimlik verir.</li>
+      <li><strong>Hesap zorunlu değil</strong>Kayıt veya şifre istenmez; uygulama size rastgele bir kimlik verir. Google ile yedekleme isteğe bağlıdır, yalnız ücretli paket alırken gerekir.</li>
       <li><strong>Açılışa kadar kapalı</strong>Kareler açılış saatine kadar, odayı kuran kişi dahil kimseye gösterilmez.</li>
       <li><strong>Konum fotoğrafta kalmaz</strong>Konum ve cihaz bilgisi (EXIF), kare telefonunuzdan çıkmadan silinir.</li>
-      <li><strong>Reklam ve analiz yok</strong>Bu sürümde reklam, kullanım analizi veya çökme raporlama SDK'sı yok.</li>
-      <li><strong>Yalnızca kamera izni</strong>Konum, rehber, mikrofon veya galeri izni istenmez.</li>
+      <li><strong>Reklam yok, isimsiz istatistik</strong>Reklam yok. Uygulamanın nasıl kullanıldığını isimsiz sayılarla ölçeriz; Ayarlar'dan kapatabilirsiniz.</li>
+      <li><strong>Kamera ve bildirim izni</strong>Konum, rehber, mikrofon veya galeri izni istenmez. Bildirim izni isteğe bağlıdır.</li>
       <li><strong>Tek e-postayla silme</strong>Verileriniz en geç 30 gün içinde ücretsiz silinir. <a href="#sil">Nasıl?</a></li>
     </ul>
     <nav class="toc" aria-labelledby="toc-baslik">
@@ -217,8 +217,9 @@
         <p>AfterRoll, bir etkinlikteki herkesin aynı "rulo"ya fotoğraf çektiği bir kullan-at kamera uygulamasıdır. Bir kişi oda kurar, diğerleri davet koduyla katılır ve herkes sınırlı sayıda kare çeker.</p>
         <ul>
           <li>Kareler çekildikten sonra sunucuya yüklenir; odanın açılış saatine kadar odayı kuran kişi dahil hiç kimse uygulamada göremez.</li>
-          <li>Kullanıcı hesabı, e-posta veya şifre gerekmez.</li>
-          <li>Uygulamanın bu sürümünde reklam, kullanım analizi (analitik) veya otomatik çökme raporlama SDK'sı yer almaz.</li>
+          <li>Ücretsiz kullanım için hesap, e-posta veya şifre gerekmez. Ücretli bir paket (Parti veya Düğün) almak için rulolarınızı Google hesabınızla yedeklemeniz gerekir.</li>
+          <li>Ücretli paketler Google Play Faturalandırma ile satın alınır. Ödeme bilgileriniz Google tarafından işlenir; SEU Studios kart veya banka bilgilerinizi görmez.</li>
+          <li>Uygulamada reklam ve otomatik çökme raporlama SDK'sı yer almaz. Kullanım istatistikleri için Google Analytics for Firebase kullanılır (bkz. <a href="#istatistik">Kullanım istatistikleri</a>).</li>
         </ul>
       </section>
 
@@ -232,12 +233,17 @@
           <li><strong>Fotoğraflar:</strong> Uygulamayla çektiğiniz kareler, bunların küçük kopyaları ve çekilme zamanı. Çekim tarihi karenin üzerine de basılır.</li>
           <li><strong>Raporlar ve engellemeler:</strong> Bir kareyi veya kişiyi raporladığınızda raporun sebebi, zamanı ve neyi raporladığınız kaydedilir. Raporlanan kişi raporu kimin gönderdiğini görmez. Engellediğiniz kişilerin listesi anonim kimliğinize bağlı saklanır ve yalnızca size gösterilecek içeriği süzmek için kullanılır.</li>
           <li><strong>Teknik kimlikler:</strong> Uygulamanın gerçek kopyası olup olmadığını denetlemek için kullanılan Google Play Integrity sonucu ve Firebase'in uygulama kurulumuna verdiği kimlik.</li>
+          <li><strong>Google ile yedekleme (isteğe bağlı):</strong> Rulolarınızı Google hesabınızla yedeklerseniz, Firebase kimlik kaydınızda Google hesabınızın e-posta adresi, adı ve profil resmi bağlantısı tutulur. Bu bilgiler rulolarınızda görünmez ve odadaki kişilerle paylaşılmaz; yalnızca rulolarınızı yeni bir telefonda geri getirmek ve ücretli paketleri hesabınıza bağlamak için kullanılır.</li>
+          <li><strong>Satın alma kayıtları:</strong> Ücretli paket aldığınızda Google Play'in verdiği satın alma jetonu (sunucuda tek yönlü özet olarak), sipariş numarası, ürün, satın alma zamanı, hangi ruloya uygulandığı ve varsa iade durumu saklanır. Bu kayıtlar ödemeyi doğrulamak, aynı ödemenin iki kez kullanılmasını önlemek ve iadeleri işlemek için tutulur.</li>
+          <li><strong>Bildirim adresi:</strong> Bildirimlere izin verdiyseniz, rulo açıldığında haber verebilmek için Firebase Cloud Messaging'in bu kuruluma verdiği adres. Yalnızca sunucu okur; adres geçersiz çıktığında (örneğin uygulama kaldırıldıktan sonra) silinir.</li>
         </ul>
         <p>Fotoğraflardaki konum ve cihaz bilgisi (EXIF), kare telefonunuzdan yüklenmeden önce silinir.</p>
         <h3>Toplanmayan veriler</h3>
-        <p>Konum, rehber, mikrofon kaydı ve telefonunuzdaki diğer fotoğraflar toplanmaz. Uygulama yalnızca kamera iznini, kamerayı ilk açtığınızda ister.</p>
+        <p>Konum, rehber, mikrofon kaydı ve telefonunuzdaki diğer fotoğraflar toplanmaz. Uygulama kamera iznini kamerayı ilk açtığınızda, bildirim iznini ise bir rulo kurduğunuzda veya bir ruloya katıldığınızda ister; bildirim izni vermek zorunlu değildir.</p>
+        <h3 id="istatistik">Kullanım istatistikleri</h3>
+        <p>Uygulamayı geliştirmek için Google Analytics for Firebase ile isimsiz kullanım sayıları toplanır: bir rulonun kurulması, bir ruloya katılma, kare çekilmesi, bir rulonun açılması ve galerinin açılması gibi olaylar, ayrıca Firebase'in otomatik topladığı oturum ve cihaz türü bilgileri. İsim, rulo adı, davet kodu, fotoğraf ve reklam kimliği gönderilmez; reklam ve kişiselleştirme amaçlı kullanım kapalıdır. Bu ölçüm varsayılan olarak açıktır; ilk açılışta size söylenir ve <strong>Ayarlar &gt; İstatistik paylaşımı</strong> bölümünden istediğiniz zaman kapatabilirsiniz. Kapattığınızda bu telefondan istatistik gönderilmez.</p>
         <h3>Telefonunuzda tutulanlar</h3>
-        <p>Yüklenmeyi bekleyen kareler ve uygulama tercihleriniz telefonunuzda tutulur. Android yedeklemeniz açıksa yazdığınız ad gibi tercihler Google hesabınızın yedeğine girebilir; kareler girmez. Davet linkiyle kurulum yaptığınızda oda kodunu doldurabilmek için Google Play'in kurulum yönlendirme bilgisi bir kez okunur.</p>
+        <p>Açılan bir rulodan kaydettiğiniz kareler telefonunuzun <strong>Resimler/AfterRoll</strong> klasörüne kaydedilir (Android 7-9'da paylaşım menüsünde seçtiğiniz yere gider). Bu kopyalar sizin telefonunuzdadır; AfterRoll'dan verileriniz silindiğinde silinmez. Yüklenmeyi bekleyen kareler ve uygulama tercihleriniz telefonunuzda tutulur. Android yedeklemeniz açıksa yazdığınız ad gibi tercihler Google hesabınızın yedeğine girebilir; kareler girmez. Davet linkiyle kurulum yaptığınızda oda kodunu doldurabilmek için Google Play'in kurulum yönlendirme bilgisi bir kez okunur.</p>
       </section>
 
       <section id="sunucular" aria-labelledby="sunucular-baslik">
@@ -252,6 +258,7 @@
         <ul>
           <li><strong>Odanın üyeleri:</strong> Adınızı görür. Kareler, odanın açılış saatinden sonra yalnızca o odanın üyelerine gösterilir.</li>
           <li><strong>Davet kodunu bilen kişiler:</strong> Koda sahip olan herkes odaya katılabilir; kodu yalnızca güvendiğiniz kişilerle paylaşın.</li>
+          <li><strong>Google:</strong> Ücretli paket aldığınızda ödeme Google Play üzerinden yapılır ve Google'ın kendi gizlilik politikasına tabidir. Satın almanın geçerliliğini denetlemek için sipariş bilgisi Google Play'den sorgulanır.</li>
           <li><strong>Geliştirici:</strong> Silme talebi, güvenlik sorunu veya yasal yükümlülük gibi zorunlu durumlar dışında karelere bakmaz. Uygulama içinden raporlanan bir kare ise yalnızca raporu incelemek için görülür.</li>
         </ul>
         <p>Başkalarının fotoğrafını çekerken izinlerini almak, kareyi çeken kişinin sorumluluğundadır.</p>
@@ -259,17 +266,18 @@
 
       <section id="sil" aria-labelledby="sil-baslik">
         <h2 id="sil-baslik"><span class="frame" aria-hidden="true">6</span>Saklama ve Veri Silme</h2>
-        <p>Ücretsiz odalar açılıştan 7 gün sonra kapanır. <strong>Kapanan odalar şu an kendiliğinden silinmez;</strong> veriler siz silinmesini isteyene kadar saklanabilir. Uygulamayı kaldırmak telefonunuzdaki verileri siler, sunucudakileri silmez.</p>
+        <p>Ücretsiz odalar açılıştan 7 gün, Parti paketli odalar 30 gün, Düğün paketli odalar 1 yıl sonra kapanır. <strong>Kapanan odalar şu an kendiliğinden silinmez;</strong> veriler siz silinmesini isteyene kadar saklanabilir. Uygulamayı kaldırmak telefonunuzdaki verileri siler, sunucudakileri silmez.</p>
         <h3>AfterRoll verilerinizi nasıl sildirirsiniz?</h3>
         <ol>
-          <li><a href="mailto:madebyseu@gmail.com?subject=AfterRoll%20veri%20silme">madebyseu@gmail.com</a> adresine <strong>"AfterRoll veri silme"</strong> konusuyla yazın.</li>
+          <li>Uygulamada <strong>Ayarlar &gt; Verilerimi sil</strong> bölümüne dokunun: anonim kimliğinizi içeren e-posta hazır açılır. Ya da <a href="mailto:madebyseu@gmail.com?subject=AfterRoll%20veri%20silme">madebyseu@gmail.com</a> adresine <strong>"AfterRoll veri silme"</strong> konusuyla yazın.</li>
           <li>Odanın davet kodunu ve odada kullandığınız adı ekleyin. Uygulama hesap veya e-posta istemediği için kayıtlarınızı bulmak üzere bunlara ihtiyaç duyulur.</li>
           <li>Talebiniz en geç <strong>30 gün</strong> içinde ücretsiz olarak sonuçlandırılır ve size yanıt verilir.</li>
         </ol>
         <ul>
           <li><strong>Silinenler:</strong> Adınız, anonim kimliğinize bağlı üyelik kayıtlarınız ve çektiğiniz kareler (küçük kopyalarıyla birlikte).</li>
           <li><strong>Odayı siz kurduysanız:</strong> Oda ve odadaki tüm kareler silinir.</li>
-          <li><strong>Saklanabilecekler:</strong> Talebinizle ilgili yazışma ve Google'ın kısa süreli güvenlik kayıtları ile yedekleri.</li>
+          <li><strong>Google yedeği:</strong> Hesabınızı Google ile yedeklediyseniz bu bağlantı ve e-posta adresiniz de silinir.</li>
+          <li><strong>Saklanabilecekler:</strong> Satın alma kayıtları, yasal muhasebe ve iade yükümlülükleri için gereken süre boyunca; talebinizle ilgili yazışma ve Google'ın kısa süreli güvenlik kayıtları ile yedekleri.</li>
         </ul>
       </section>
 
