@@ -173,7 +173,7 @@
       <h1>Gizlilik Politikası</h1>
       <p class="lead">Bu politika, SEU Studios tarafından geliştirilen AfterRoll uygulamasının hangi bilgileri işlediğini, bu bilgileri nerede sakladığını ve verilerinizi nasıl sildirebileceğinizi açıklar.</p>
       <ul class="meta">
-        <li><strong>Son güncelleme:</strong> <time datetime="2026-12-12">12 Aralık 2026</time></li>
+        <li><strong>Son güncelleme:</strong> <time datetime="2026-12-13">13 Aralık 2026</time></li>
         <li><strong>Uygulama paketi:</strong> com.seustudios.afterroll</li>
       </ul>
       <div class="filmstrip" aria-hidden="true"><div class="frames"><span></span><span></span><span></span><span></span><span></span><span></span></div><p class="edge">AFTERROLL 400 ▸ 27</p></div>
@@ -183,8 +183,8 @@
       <li><strong>Hesap zorunlu değil</strong>Kayıt veya şifre istenmez; uygulama size rastgele bir kimlik verir. Google ile yedekleme isteğe bağlıdır, yalnız ücretli paket alırken gerekir.</li>
       <li><strong>Açılışa kadar kapalı</strong>Kareler açılış saatine kadar, odayı kuran kişi dahil kimseye gösterilmez.</li>
       <li><strong>Konum fotoğrafta kalmaz</strong>Konum ve cihaz bilgisi (EXIF), kare telefonunuzdan çıkmadan silinir.</li>
-      <li><strong>Reklam yok, isimsiz istatistik</strong>Reklam yok. Uygulamanın nasıl kullanıldığını isimsiz sayılarla ölçeriz; Ayarlar'dan kapatabilirsiniz.</li>
-      <li><strong>Kamera ve bildirim izni</strong>Konum, rehber, mikrofon veya galeri izni istenmez. Bildirim izni isteğe bağlıdır.</li>
+      <li><strong>Reklam yok, istatistik isteğe bağlı</strong>Reklam yok. Uygulamanın nasıl kullanıldığını isimsiz sayılarla ölçer, çökmeleri raporlarız; ikisini Ayarlar'dan tek anahtarla kapatabilirsiniz.</li>
+      <li><strong>Kamera ve bildirim izni</strong>Konum, rehber, mikrofon veya galeri izni istenmez. Bildirim izni isteğe bağlıdır. Kurumsal logo, izin gerektirmeyen Android fotoğraf seçicisiyle seçilir.</li>
       <li><strong>Tek e-postayla silme</strong>Verileriniz en geç 30 gün içinde ücretsiz silinir. <a href="#sil">Nasıl?</a></li>
     </ul>
     <nav class="toc" aria-labelledby="toc-baslik">
@@ -217,9 +217,9 @@
         <p>AfterRoll, bir etkinlikteki herkesin aynı "rulo"ya fotoğraf çektiği bir kullan-at kamera uygulamasıdır. Bir kişi oda kurar, diğerleri davet koduyla katılır ve herkes sınırlı sayıda kare çeker.</p>
         <ul>
           <li>Kareler çekildikten sonra sunucuya yüklenir; odanın açılış saatine kadar odayı kuran kişi dahil hiç kimse uygulamada göremez.</li>
-          <li>Ücretsiz kullanım için hesap, e-posta veya şifre gerekmez. Ücretli bir paket (Parti veya Düğün) almak için rulolarınızı Google hesabınızla yedeklemeniz gerekir.</li>
+          <li>Ücretsiz kullanım için hesap, e-posta veya şifre gerekmez. Ücretli bir paket (Parti, Düğün veya Kurumsal) almak için rulolarınızı Google hesabınızla yedeklemeniz gerekir.</li>
           <li>Ücretli paketler Google Play Faturalandırma ile satın alınır. Ödeme bilgileriniz Google tarafından işlenir; SEU Studios kart veya banka bilgilerinizi görmez.</li>
-          <li>Uygulamada reklam ve otomatik çökme raporlama SDK'sı yer almaz. Kullanım istatistikleri için Google Analytics for Firebase kullanılır (bkz. <a href="#istatistik">Kullanım istatistikleri</a>).</li>
+          <li>Uygulamada reklam yer almaz. Kullanım istatistikleri için Google Analytics for Firebase, çökme raporları için Firebase Crashlytics kullanılır (bkz. <a href="#istatistik">Kullanım istatistikleri ve çökme raporları</a>).</li>
         </ul>
       </section>
 
@@ -235,13 +235,17 @@
           <li><strong>Teknik kimlikler:</strong> Uygulamanın gerçek kopyası olup olmadığını denetlemek için kullanılan Google Play Integrity sonucu ve Firebase'in uygulama kurulumuna verdiği kimlik.</li>
           <li><strong>Google ile yedekleme (isteğe bağlı):</strong> Rulolarınızı Google hesabınızla yedeklerseniz, Firebase kimlik kaydınızda Google hesabınızın e-posta adresi, adı ve profil resmi bağlantısı tutulur. Bu bilgiler rulolarınızda görünmez ve odadaki kişilerle paylaşılmaz; yalnızca rulolarınızı yeni bir telefonda geri getirmek ve ücretli paketleri hesabınıza bağlamak için kullanılır.</li>
           <li><strong>Satın alma kayıtları:</strong> Ücretli paket aldığınızda Google Play'in verdiği satın alma jetonu (sunucuda tek yönlü özet olarak), sipariş numarası, ürün, satın alma zamanı, hangi ruloya uygulandığı ve varsa iade durumu saklanır. Bu kayıtlar ödemeyi doğrulamak, aynı ödemenin iki kez kullanılmasını önlemek ve iadeleri işlemek için tutulur.</li>
+          <li><strong>Ortak ev sahipleri (Kurumsal paket):</strong> Kurumsal bir rulonun ev sahibi en çok üç üyeyi ortak ev sahibi yapabilir. Kimin ortak ev sahibi olduğu ve ne zaman atandığı rulo kaydında tutulur.</li>
+          <li><strong>Şirket logosu (Kurumsal paket):</strong> Ev sahibi isterse telefonundan bir logo seçip yükler. Logo telefonda yeniden çizilerek yüklenir; içindeki konum, cihaz ve diğer gömülü bilgiler (EXIF ve metin alanları) telefondan çıkmadan silinir. Sunucu da gömülü bilgi taşıyan dosyayı kabul etmez. Ev sahibinin logoyu kullanma hakkı olduğunu onayladığı da kaydedilir.</li>
+          <li><strong>Açılış saati değişiklikleri:</strong> Açılış saati değiştirildiğinde yeni saat, kaç kez değiştirildiği, değişikliğin zamanı ve kimin değiştirdiği rulo kaydında tutulur.</li>
           <li><strong>Bildirim adresi:</strong> Bildirimlere izin verdiyseniz, rulo açıldığında haber verebilmek için Firebase Cloud Messaging'in bu kuruluma verdiği adres. Yalnızca sunucu okur; adres geçersiz çıktığında (örneğin uygulama kaldırıldıktan sonra) silinir.</li>
         </ul>
         <p>Fotoğraflardaki konum ve cihaz bilgisi (EXIF), kare telefonunuzdan yüklenmeden önce silinir.</p>
         <h3>Toplanmayan veriler</h3>
-        <p>Konum, rehber, mikrofon kaydı ve telefonunuzdaki diğer fotoğraflar toplanmaz. Uygulama kamera iznini kamerayı ilk açtığınızda, bildirim iznini ise bir rulo kurduğunuzda veya bir ruloya katıldığınızda ister; bildirim izni vermek zorunlu değildir.</p>
-        <h3 id="istatistik">Kullanım istatistikleri</h3>
+        <p>Konum, rehber, mikrofon kaydı ve telefonunuzdaki diğer fotoğraflar toplanmaz; tek istisna, Kurumsal rulonun ev sahibinin Android'in fotoğraf seçicisiyle kendisinin seçtiği logo görselidir ve bunun için galeri izni istenmez. Uygulama kamera iznini kamerayı ilk açtığınızda, bildirim iznini ise bir rulo kurduğunuzda veya bir ruloya katıldığınızda ister; bildirim izni vermek zorunlu değildir.</p>
+        <h3 id="istatistik">Kullanım istatistikleri ve çökme raporları</h3>
         <p>Uygulamayı geliştirmek için Google Analytics for Firebase ile isimsiz kullanım sayıları toplanır: bir rulonun kurulması, bir ruloya katılma, kare çekilmesi, bir rulonun açılması ve galerinin açılması gibi olaylar, ayrıca Firebase'in otomatik topladığı oturum ve cihaz türü bilgileri. İsim, rulo adı, davet kodu, fotoğraf ve reklam kimliği gönderilmez; reklam ve kişiselleştirme amaçlı kullanım kapalıdır. Bu ölçüm varsayılan olarak açıktır; ilk açılışta size söylenir ve <strong>Ayarlar &gt; İstatistik paylaşımı</strong> bölümünden istediğiniz zaman kapatabilirsiniz. Kapattığınızda bu telefondan istatistik gönderilmez.</p>
+        <p>Uygulama çökerse ya da beklenmeyen bir hata olursa Firebase Crashlytics ile bir çökme raporu gönderilir: hatanın teknik ayrıntısı (yığın izi), cihaz modeli, Android ve uygulama sürümü. Rapora adınız, rulo adı ya da kullanıcı kimliğiniz eklenmez. Çökme raporları yalnız Google Play'den kurulan sürümden ve <strong>İstatistik paylaşımı</strong> açıkken gönderilir; anahtarı kapattığınızda çökme raporu da gönderilmez. Raporlar Crashlytics'te 90 gün saklanır.</p>
         <h3>Telefonunuzda tutulanlar</h3>
         <p>Açılan bir rulodan kaydettiğiniz kareler telefonunuzun <strong>Resimler/AfterRoll</strong> klasörüne kaydedilir (Android 7-9'da paylaşım menüsünde seçtiğiniz yere gider). Bu kopyalar sizin telefonunuzdadır; AfterRoll'dan verileriniz silindiğinde silinmez. Yüklenmeyi bekleyen kareler ve uygulama tercihleriniz telefonunuzda tutulur. Android yedeklemeniz açıksa yazdığınız ad gibi tercihler Google hesabınızın yedeğine girebilir; kareler girmez. Davet linkiyle kurulum yaptığınızda oda kodunu doldurabilmek için Google Play'in kurulum yönlendirme bilgisi bir kez okunur.</p>
       </section>
@@ -258,6 +262,9 @@
         <ul>
           <li><strong>Odanın üyeleri:</strong> Adınızı görür. Kareler, odanın açılış saatinden sonra yalnızca o odanın üyelerine gösterilir.</li>
           <li><strong>Davet kodunu bilen kişiler:</strong> Koda sahip olan herkes odaya katılabilir; kodu yalnızca güvendiğiniz kişilerle paylaşın.</li>
+          <li><strong>Rulodaki herkes:</strong> Kurumsal rulonun logosunu görür; logo davet ve QR ekranında, masa kartında ve film şeridinde gösterilir, misafirlerin karelerine basılmaz. Ortak ev sahiplerinin adı üye listesinde "Ortak ev sahibi" olarak görünür.</li>
+          <li><strong>Ortak ev sahipleri:</strong> Kareleri, rulo açıldıktan sonra diğer üyeler gibi görür; ek olarak bir kareyi herkesten gizleyebilir ve üye çıkarabilir. Açılıştan önce ortak ev sahibi de kareleri göremez.</li>
+          <li><strong>Google (istatistik ve çökme raporları):</strong> Google Analytics for Firebase ve Firebase Crashlytics verileri Google tarafından SEU Studios adına işlenir.</li>
           <li><strong>Google:</strong> Ücretli paket aldığınızda ödeme Google Play üzerinden yapılır ve Google'ın kendi gizlilik politikasına tabidir. Satın almanın geçerliliğini denetlemek için sipariş bilgisi Google Play'den sorgulanır.</li>
           <li><strong>Geliştirici:</strong> Silme talebi, güvenlik sorunu veya yasal yükümlülük gibi zorunlu durumlar dışında karelere bakmaz. Uygulama içinden raporlanan bir kare ise yalnızca raporu incelemek için görülür.</li>
         </ul>
@@ -266,7 +273,7 @@
 
       <section id="sil" aria-labelledby="sil-baslik">
         <h2 id="sil-baslik"><span class="frame" aria-hidden="true">6</span>Saklama ve Veri Silme</h2>
-        <p>Ücretsiz odalar açılıştan 7 gün, Parti paketli odalar 30 gün, Düğün paketli odalar 1 yıl sonra kapanır. <strong>Kapanan odalar şu an kendiliğinden silinmez;</strong> veriler siz silinmesini isteyene kadar saklanabilir. Uygulamayı kaldırmak telefonunuzdaki verileri siler, sunucudakileri silmez.</p>
+        <p>Ücretsiz odalar açılıştan 7 gün, Parti paketli odalar 30 gün, Düğün ve Kurumsal paketli odalar 1 yıl sonra kapanır. <strong>Kapanan odalar şu an kendiliğinden silinmez;</strong> veriler siz silinmesini isteyene kadar saklanabilir. Uygulamayı kaldırmak telefonunuzdaki verileri siler, sunucudakileri silmez.</p>
         <h3>AfterRoll verilerinizi nasıl sildirirsiniz?</h3>
         <ol>
           <li>Uygulamada <strong>Ayarlar &gt; Verilerimi sil</strong> bölümüne dokunun: anonim kimliğinizi içeren e-posta hazır açılır. Ya da <a href="mailto:madebyseu@gmail.com?subject=AfterRoll%20veri%20silme">madebyseu@gmail.com</a> adresine <strong>"AfterRoll veri silme"</strong> konusuyla yazın.</li>
@@ -276,6 +283,7 @@
         <ul>
           <li><strong>Silinenler:</strong> Adınız, anonim kimliğinize bağlı üyelik kayıtlarınız ve çektiğiniz kareler (küçük kopyalarıyla birlikte).</li>
           <li><strong>Odayı siz kurduysanız:</strong> Oda ve odadaki tüm kareler silinir.</li>
+          <li><strong>Logo:</strong> Ev sahibi logoyu değiştirdiğinde eskisi, kaldırdığında logo hemen silinir. Kurumsal paket iade edilirse logo da hemen silinir ve ortak ev sahipleri sıradan üye olur. Bunların dışında logo ruloyla birlikte saklanır ve rulo silindiğinde silinir.</li>
           <li><strong>Google yedeği:</strong> Hesabınızı Google ile yedeklediyseniz bu bağlantı ve e-posta adresiniz de silinir.</li>
           <li><strong>Saklanabilecekler:</strong> Satın alma kayıtları, yasal muhasebe ve iade yükümlülükleri için gereken süre boyunca; talebinizle ilgili yazışma ve Google'ın kısa süreli güvenlik kayıtları ile yedekleri.</li>
         </ul>
@@ -327,7 +335,7 @@
       <p><strong>AfterRoll</strong> · SEU Studios</p>
       <p><a href="./" aria-current="page">Gizlilik Politikası</a> · <a href="kosullar/">Kullanım Şartları</a></p>
       <p>İletişim: <a href="mailto:madebyseu@gmail.com">madebyseu@gmail.com</a></p>
-      <p>Son güncelleme: <time datetime="2026-12-12">12 Aralık 2026</time></p>
+      <p>Son güncelleme: <time datetime="2026-12-13">13 Aralık 2026</time></p>
     </div>
   </footer>
 </body>
